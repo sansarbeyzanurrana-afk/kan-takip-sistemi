@@ -76,7 +76,7 @@ namespace WindowsFormsApp13
                 Font = new Font("Segoe UI Semibold", 16F),
                 ForeColor = Color.White,
                 AutoSize = true,
-                Location = new Point(72, 10),
+                Location = new Point(84, 10),
                 BackColor = Color.Transparent
             };
             var lblAlt = new Label
@@ -85,12 +85,12 @@ namespace WindowsFormsApp13
                 Font = new Font("Segoe UI", 9.5F),
                 ForeColor = Color.FromArgb(255, 205, 210),
                 AutoSize = true,
-                Location = new Point(74, 42),
+                Location = new Point(86, 42),
                 BackColor = Color.Transparent
             };
-            panel.Controls.Add(ikon);
             panel.Controls.Add(lblBaslik);
             panel.Controls.Add(lblAlt);
+            panel.Controls.Add(ikon);
             return panel;
         }
 
@@ -119,8 +119,7 @@ namespace WindowsFormsApp13
             {
                 var cb = (ComboBox)c;
                 cb.Font = Giris;
-                cb.FlatStyle = FlatStyle.Flat;
-                cb.BackColor = Color.White;
+                cb.FlatStyle = FlatStyle.System; // çerçeve görünür kalsın
             }
             else if (c is DateTimePicker)
             {
